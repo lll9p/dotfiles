@@ -286,6 +286,7 @@ def "with-proxies" [block: closure] {
         HTTP_PROXY: "http://127.0.0.1:1081"
         HTTPS_PROXY: "http://127.0.0.1:1081"
         ALL_PROXY: "socks5://127.0.0.1:1081"
+        GRPC_ENABLE_HTTP_PROXY: 1
     }
     with-env $proxy_env {
         do $block
