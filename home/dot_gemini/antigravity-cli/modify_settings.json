@@ -1,0 +1,17 @@
+{{- /* chezmoi:modify-template */ -}}
+{{- $old := dict -}}
+{{- if ne (.chezmoi.stdin | trim) "" -}}
+{{- $old = fromJson .chezmoi.stdin -}}
+{{- end -}}
+
+{{- $new := includeTemplate "agy/settings.json" | fromJson -}}
+
+{{- if hasKey $old "modelProvider" -}}
+{{- $new = $new | setValueAtPath "modelProvider" (get $old "modelProvider") -}}
+{{- end -}}
+
+{{- if hasKey $old "trustedWorkspaces" -}}
+{{- $new = $new | setValueAtPath "trustedWorkspaces" (get $old "trustedWorkspaces") -}}
+{{- end -}}
+
+{{- $new | toPrettyJson }}

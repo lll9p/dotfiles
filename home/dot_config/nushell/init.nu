@@ -3,8 +3,7 @@ source env.nu
 source alias.nu
 source functions.nu
 source prompt.nu
-source codex.nu
-source claude.nu
+source agys.nu
 source completions.nu
 
 source plugins.nu

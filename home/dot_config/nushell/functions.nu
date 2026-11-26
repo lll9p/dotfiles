@@ -247,27 +247,6 @@ export def --env activate [
   ] | flatten | compact)
  }
 }
-# change scoop-cn proxy url
-def scoop-cn [url: string] {
-    let url = $url | str replace --regex "/$" ""
-    let buckets_dir = ($nu.home-dir | path join "scoop" "buckets")
-
-    if not ($buckets_dir | path exists) {
-        error make { msg: $"Scoop buckets directory not found: ($buckets_dir)" }
-    }
-
-    scoop config scoop_repo $"($url)/https://github.com/ScoopInstaller/Scoop"
-
-    let main_bucket = ($buckets_dir | path join "main")
-    if ($main_bucket | path exists) {
-        git -C $main_bucket remote set-url origin $"($url)/https://github.com/ScoopInstaller/Main"
-    }
-
-    let cn_bucket = ($buckets_dir | path join "scoop-cn")
-    if ($cn_bucket | path exists) {
-        git -C $cn_bucket remote set-url origin $"($url)/https://github.com/duzyn/scoop-cn"
-    }
-}
 
 def --env proxies [] {
   $env.http_proxy = "localhost:1081"
