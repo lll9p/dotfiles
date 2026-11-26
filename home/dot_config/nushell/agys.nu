@@ -1,6 +1,6 @@
 # agy switch
 
-def --env agy-switch [mode: string] {
+def --env agys [mode: string] {
     let settings = "~/.gemini/antigravity-cli/settings.json" | path expand
     let data = if ($settings | path exists) { open $settings } else { {} }
     let orig_provider = $data.modelProvider?
