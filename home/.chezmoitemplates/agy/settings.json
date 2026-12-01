@@ -1,5 +1,6 @@
 {
   "allowNonWorkspaceAccess": true,
+  "altScreenMode": "always",
   "colorScheme": "light",
   "model": "Gemini 4 Neon (High)",
   "permissions": {
