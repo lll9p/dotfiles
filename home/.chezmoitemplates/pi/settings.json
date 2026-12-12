@@ -1,6 +1,6 @@
 {
   "defaultProvider": "openai",
-  "defaultModel": "gpt-6.2-sol",
+  "defaultModel": "gpt-6.3-astra",
   "defaultThinkingLevel": "high",
   "defaultTools": ["+codemode"],
   "theme": "light",
@@ -35,5 +35,6 @@
   "hideThinkingBlock": false,
   "outputPad": 0,
   "collapseChangelog": true,
-  "enableInstallTelemetry": false
+  "enableInstallTelemetry": false,
+  "radiusIntroShown": false
 }
