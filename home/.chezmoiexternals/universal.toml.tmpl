@@ -3,8 +3,8 @@
 [".config/alacritty/themes/collections"]
     type = "archive"
     urls = [
-        "https://codeload.github.com/alacritty/alacritty-theme/zip/refs/heads/master",
         {{ printf "%s%s" $ghProxy "https://codeload.github.com/alacritty/alacritty-theme/zip/refs/heads/master" | quote }},
+        "https://codeload.github.com/alacritty/alacritty-theme/zip/refs/heads/master",
     ]
     exact = true
     stripComponents = 2
@@ -16,8 +16,8 @@
 [".config/nushell/completions/{{ . }}/{{ . }}-completions.nu"]
     type = "file"
     urls = [
-        {{ $url | quote }},
         {{ printf "%s%s" $ghProxy $url | quote }},
+        {{ $url | quote }},
     ]
     refreshPeriod = "168h"
 {{- end }}
@@ -25,15 +25,15 @@
 [".config/nushell/themes/one-half-light.nu"]
     type = "file"
     urls = [
-        "https://raw.githubusercontent.com/nushell/nu_scripts/main/themes/nu-themes/one-half-light.nu",
         {{ printf "%s%s" $ghProxy "https://raw.githubusercontent.com/nushell/nu_scripts/main/themes/nu-themes/one-half-light.nu" | quote }},
+        "https://raw.githubusercontent.com/nushell/nu_scripts/main/themes/nu-themes/one-half-light.nu",
     ]
     refreshPeriod = "168h"
 
 [".config/opencode/themes/one-half-light.json"]
     type = "file"
     urls = [
-        "https://raw.githubusercontent.com/scaryrawr/base16-opencode/main/themes/base24-one-half-light.json",
         {{ printf "%s%s" $ghProxy "https://raw.githubusercontent.com/scaryrawr/base16-opencode/main/themes/base24-one-half-light.json" | quote }},
+        "https://raw.githubusercontent.com/scaryrawr/base16-opencode/main/themes/base24-one-half-light.json",
     ]
     refreshPeriod = "168h"
