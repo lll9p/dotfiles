@@ -41,7 +41,8 @@
       "command(wc)",
       "command(whereis)",
       "command(which)",
-      "command(strings)"
+      "command(strings)",
+      "mcp(qms-db-mcp/mysql_query)"
     ],
     "deny": [
       "command(rm -rf)",
