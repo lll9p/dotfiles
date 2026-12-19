@@ -7,7 +7,7 @@ def --env agys [mode: string] {
 
     if $mode == "api" {
         $data | upsert modelProvider "gemini" | to json | save -f $settings
-    } else if $mode == "account" {
+    } else if $mode == "account" and ("modelProvider" in $data) {
         $data | reject modelProvider | to json | save -f $settings
     }
 

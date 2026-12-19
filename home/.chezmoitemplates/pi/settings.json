@@ -12,11 +12,11 @@
     "gpt-5.6*",
     "gpt-6*",
     "gemini-4*",
+    "gemini-helium",
     "deepseek-*",
     "grok-*",
     "claude-opus-*",
-    "claude-fable*",
-    "mistral-*"
+    "claude-fable-*"
   ],
   "packages": [
     "npm:@cortexkit/pi-magic-context",
