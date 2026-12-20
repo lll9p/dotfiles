@@ -1,9 +1,7 @@
 model_provider = "anyrouter"
-model = "gpt-6-astra"
+model = "gpt-6.3-astra"
 review_model = ""
 model_reasoning_effort = "high"
-
-windows_wsl_setup_acknowledged = true
 
 model_context_window = 525000
 model_auto_compact_token_limit = 472000

@@ -1,0 +1,11 @@
+{
+  "defaults": false,
+  "offerForegroundSubagents": false,
+  "prompts": [
+    {
+      "models": ["gpt-*-astra"],
+      "position": "append",
+      "file": "model-prompts/astra.md"
+    }
+  ]
+}
