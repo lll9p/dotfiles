@@ -20,7 +20,7 @@
     "npm:pi-compact-tools",
     "npm:pi-schedule-prompt",
     "npm:pi-markdown-preview",
-    "proper-model-prompts",
+    "npm:proper-model-prompts",
     "git:github.com/DietrichGebert/ponytail",
     { "source": "npm:pi-scientific-skills", "extensions": [], "skills": [] }
   ],
